@@ -44,3 +44,23 @@ make examples #optional
 ```
 At this point, dpdk should be setup and you can try running any example to test it out.
 
+Next, we clone openNetVM by
+```bash
+git clone https://github.com/sdnfv/openNetVM
+cd openNetVM
+```
+Now, we remove the dpdk folder present and create a link to the dpdk repository we set up earlier.
+```bash
+rm dpdk
+ln -s /path/to/dpdk .
+```
+
+Then a few commands to help setup openNetVM
+```bash
+echo export ONVM_HOME=$(pwd) >> ~/.bashrc
+echo export ONVM_NUM_HUGEPAGES=1024 >> ~/.bashrc
+source ~/.bashrc
+sudo sh -c "echo 0 > /proc/sys/kernel/randomize_va_space"
+```
+and then the rest can be followed from ~[here](https://github.com/sdnfv/openNetVM/blob/master/docs/Install.md#make-and-test-opennetvm)
+[Make sure to use proper portmask and coremask for your system while running onvm manager and examples]
