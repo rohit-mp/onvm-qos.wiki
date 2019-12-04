@@ -62,5 +62,7 @@ echo export ONVM_NUM_HUGEPAGES=1024 >> ~/.bashrc
 source ~/.bashrc
 sudo sh -c "echo 0 > /proc/sys/kernel/randomize_va_space"
 ```
-and then the rest can be followed from ~[here](https://github.com/sdnfv/openNetVM/blob/master/docs/Install.md#make-and-test-opennetvm)
+Another thing left to do is binding the NIC to DPDK driver. You can check point 3 of ![troubleshooting](https://github.com/sdnfv/openNetVM/blob/master/docs/Install.md#troubleshooting) to bind existing NIC port or if you're using a VM, you can change the settings of the VM by adding another Network Adapter and then following the instructions in point 3 of ![troubleshooting](https://github.com/sdnfv/openNetVM/blob/master/docs/Install.md#troubleshooting) [bind the newly added NIC port to the DPDK drivers].
+
+And then the rest can be followed from ![here](https://github.com/sdnfv/openNetVM/blob/master/docs/Install.md#make-and-test-opennetvm)  
 [Make sure to use proper portmask and coremask for your system while running onvm manager and examples]
