@@ -10,7 +10,7 @@ If it isn't present, you'll need to setup a Virtual Machine and continue.
 Then we need to install few packages: 
 ```bash
 sudo apt-get update
-sudo apt-get install build-essential linux-headers-$(uname -r) git
+sudo apt-get install build-essential linux-headers-$(uname -r) git libpcap-dev
 sudo apt-get install libnuma-dev
 ```
 
