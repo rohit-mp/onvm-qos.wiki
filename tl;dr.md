@@ -39,8 +39,8 @@ With that done,
 ```bash
 make config T=$RTE_TARGET
 sed -ri 's,(PMD_PCAP=).*,\1y,' build/.config
-make
-make examples #optional
+make T=$RTE_TARGET
+make examples T=$RTE_TARGET #optional
 ```
 At this point, dpdk should be setup and you can try running any example to test it out.
 
