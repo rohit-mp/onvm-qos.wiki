@@ -51,7 +51,7 @@ cd openNetVM
 ```
 Now, we remove the dpdk folder present and create a link to the dpdk repository we set up earlier.
 ```bash
-rm dpdk
+rm dpdk/ -r
 ln -s /path/to/dpdk .
 ```
 
