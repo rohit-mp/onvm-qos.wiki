@@ -42,7 +42,7 @@ sed -ri 's,(PMD_PCAP=).*,\1y,' build/.config
 make T=$RTE_TARGET
 make examples T=$RTE_TARGET #optional
 ```
-At this point, dpdk should be setup and you can try running any example to test it out.
+At this point, dpdk should be setup and you can try running any [example](https://github.com/sdnfv/openNetVM/blob/master/docs/Install.md#run-dpdk-helloworld-application) to test it out.
 
 Next, we clone openNetVM by
 ```bash
