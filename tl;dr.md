@@ -66,10 +66,10 @@ Another thing left to do is binding the NIC to DPDK driver. You can check point 
 
 You will need to bind the NIC everytime the system reboots, and to take care of that, use  
 ```bash
-echo export ONVM_NIC_PCI=" 02:02.0 " >> ~/.bashrc
+export ONVM_NIC_PCI=" 02:02.0 "
 ```  
-and run `setup_environment.sh` after every boot to setup the required environment.  
-[Note that the NIC port number above will change from system to system and you should bind the port in your system as done in the previous step.
+and run `setup_environment.sh` after every boot to setup the required environment. You could also put the export statement in your `.bashrc`.  
+[Note that the NIC port number above will change from system to system and you should bind the port in your system as done in the previous step.]
 
 And then the rest can be followed from [here](https://github.com/sdnfv/openNetVM/blob/master/docs/Install.md#make-and-test-opennetvm)  
 [Make sure to use proper portmask and coremask for your system while running onvm manager and examples]
