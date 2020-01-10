@@ -32,7 +32,8 @@ source ~/.bashrc
 Here, we'll need to provide the options to setup dpdk:
 - Press [15] to compile x86_64-native-linuxapp-gcc version
 - Press [18] to install igb_uio driver for Intel NICs
-- Press [21] or [22] based on your system and setup 1024 2MB hugepages
+- Press [21] or [22] based on your system and setup 1024 2MB hugepages  
+To check if NUMA: https://stackoverflow.com/a/11126243
 - Press [35] to quit the tool
 
 With that done,
