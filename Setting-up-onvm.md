@@ -4,7 +4,7 @@ Check if your system has a NIC supported by Intel DPDK. Run
 ```bash
 lspci | awk '/[nN]et/ {print $1}' | xargs -i% lspci -ks %
 ```
-and check if your NIC is present in the list of ![supported NICs](http://core.dpdk.org/supported/).
+and check if your NIC is present in the list of [supported NICs](http://core.dpdk.org/supported/).
 If it isn't present, you'll need to setup a Virtual Machine and continue.
 
 Then we need to install few packages: 
