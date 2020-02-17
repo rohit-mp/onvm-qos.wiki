@@ -1,3 +1,7 @@
+Note: When I wrote this, just following their `Install.md` gave me errors. But now, it seems to work fine for me. Will try to update on what the issue was soon.
+
+---
+
 These steps are what worked for me on ubuntu-18.04.
 
 Check if your system has a NIC supported by Intel DPDK. Run
