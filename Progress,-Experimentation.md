@@ -13,3 +13,25 @@ For this, we created a NF called `speed_tester_2_dest` in which, we made use of 
 ## Milestone 1
 
 ### Implement a token bucket queue for the simple forward NF.
+
+We created a NF called `simple_forward_tb`. We introduced 5 new variables, namely: 
+- `tb_rate` : The rate at which tokens are produced, i.e., 1 token is produced every `tb_rate` microseconds (-R flag)
+- `tb_depth` : The capacity of the token bucket (-D flag)
+- `tb_last_token_produced_at` : The time at which the most recent token was produced
+- `tb_cur_time` : Current time
+- `tb_tokens` : Number of tokens in the bucket
+
+Whenever the token bucket becomes empty, the time elapsed since the last produced packet, is calculated and the number of tokens produced is updated accordingly. The code can be found [here](https://github.com/rohit-mp/openNetVM/tree/token_bucket/examples/simple_forward_tb).
+
+#### Screenshots
+1. R = 10000
+
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R10000.png]]
+
+2. R = 1000
+
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R1000.png]]
+
+3. R = 100
+
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R100.png]]
