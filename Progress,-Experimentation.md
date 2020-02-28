@@ -17,7 +17,7 @@ For this, we created a NF called `speed_tester_2_dest` in which, we made use of 
 We created a NF called `simple_forward_tb`. We introduced 5 new variables, namely: 
 - `tb_rate` : The rate at which tokens are produced, i.e., 1 token is produced every `tb_rate` microseconds (-R flag)
 - `tb_depth` : The capacity of the token bucket (-D flag)
-- `tb_tokens` : Number of tokens in the bucket
+- `tb_tokens` : Number of tokens in the bucket (max. value if `tb_depth`)
 - `cur_cycles` : To store the return value of `rte_get_tsc_cycles()`
 - `last_cycle` : To store the last time of token generation
 
