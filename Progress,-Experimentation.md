@@ -12,7 +12,7 @@ For this, we created a NF called `speed_tester_2_dest` in which, we made use of 
 
 ## Milestone 1
 
-### Implement a token bucket queue for the simple forward NF.
+### Implement a token bucket queue for the simple forward NF. [WIP]
 
 We created a NF called `simple_forward_tb`. We introduced 5 new variables, namely: 
 - `tb_rate` : The rate at which tokens are produced, i.e., 1 token is produced every `tb_rate` microseconds (-R flag)
