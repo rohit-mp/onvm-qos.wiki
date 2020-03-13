@@ -21,6 +21,7 @@ We created a NF called `simple_forward_tb`. We introduced 5 new variables, namel
 - `cur_cycles` : To calculate the current time
 - `last_cycle` : To store the last time of token generation
 
+The algorithm:
 ```
 for each pkt:
   if available tokens are insufficient:
