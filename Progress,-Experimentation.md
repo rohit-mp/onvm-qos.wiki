@@ -12,7 +12,7 @@ For this, we created a NF called `speed_tester_2_dest` in which, we made use of 
 
 ## Milestone 1
 
-### Implement a token bucket queue for the simple forward NF. [WIP]
+### Implement a token bucket queue for the simple forward NF.
 
 We created a NF called `simple_forward_tb`. We introduced 5 new variables, namely: 
 - `tb_rate` : The rate at which tokens are produced (in mbps)
@@ -59,3 +59,9 @@ The code can be found [here](https://github.com/rohit-mp/openNetVM/tree/token_bu
 3. D = 100,000
 
 [[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=100000.png]]
+
+---
+
+## Milestone 2
+
+### Implement a fair queue for the simple forward application. The parameters that the queue should take are - Qlength, Number of buckets [WIP]
