@@ -34,8 +34,8 @@ for each pkt:
 The code can be found [here](https://github.com/rohit-mp/openNetVM/tree/token_bucket/examples/simple_forward_tb).
 
 #### Screenshots
-##### Varying R with D = 10000.
-1. R = 1000
+##### Varying R with D = 10,000.
+1. R = 1,000
 
 [[https://github.com/rohit-mp/onvm-qos/blob/master/img/R=1000.png]]
 
@@ -47,18 +47,15 @@ The code can be found [here](https://github.com/rohit-mp/openNetVM/tree/token_bu
 
 [[https://github.com/rohit-mp/onvm-qos/blob/master/img/R=10.png]]
 
-##### Varying D with R = 1000.
-1. D = 1000
+##### Varying D with R = 1,000.
+1. D = 1,000
 
 [[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=1000.png]]
 
-2. D = 10000
+2. D = 10,000
 
 [[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=10000.png]]
 
-3. D = 100000
+3. D = 100,000
 
 [[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=100000.png]]
-
-
-
