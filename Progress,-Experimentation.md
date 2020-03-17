@@ -18,7 +18,7 @@ We created a NF called `simple_forward_tb`. We introduced 5 new variables, namel
 - `tb_rate` : The rate at which tokens are produced (in mbps)
 - `tb_depth` : The capacity of the token bucket (in bytes)
 - `tb_tokens` : Current number of tokens in the bucket
-- `cur_cycles` : To calculate the current time
+- `cur_cycles` : To store the current time
 - `last_cycle` : To store the last time of token generation
 
 The algorithm:
