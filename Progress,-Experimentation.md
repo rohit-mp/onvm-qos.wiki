@@ -34,14 +34,31 @@ for each pkt:
 The code can be found [here](https://github.com/rohit-mp/openNetVM/tree/token_bucket/examples/simple_forward_tb).
 
 #### Screenshots
-1. R = 10000
+##### Varying R with D = 10000.
+1. R = 1000
 
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R10000.png]]
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R=1000.png]]
 
-2. R = 1000
+2. R = 100
 
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R1000.png]]
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R=100.png]]
 
-3. R = 100
+3. R = 10
 
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R100.png]]
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R=10.png]]
+
+##### Varying D with R = 1000.
+1. D = 1000
+
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=1000.png]]
+
+2. D = 10000
+
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=10000.png]]
+
+3. D = 100000
+
+[[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=100000.png]]
+
+
+
