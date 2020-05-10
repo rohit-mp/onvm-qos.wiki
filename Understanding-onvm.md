@@ -18,6 +18,7 @@ Default Callback | Advanced
 --- | ---
 Uses `onvm_nf_function_table` to inform about packet handler | Responsible for their own packets and also responsible for managing their own cores
 Packets are processed 1 by 1 | Can use pthread to handle multiple packets 
+Packets just need to be processed at the callback function | Need to handle enqueuing and dequeuing from the rings (`rte_ring`), along with processing them
 
 ## About `pkt_handlers`  
 
@@ -32,3 +33,5 @@ typedef int (*nf_pkt_handler_fn)(struct rte_mbuf *pkt, struct onvm_pkt_meta *met
 - `rte_mbuf` : DPDK wraps packet data inside this structure
 - `onvm_pkt_meta` : Packet meta
 - `onvm_nf_local_ctx` : Pointer to the struct of the NF
+
+While the rte_mbuf struct contains the actual packet data, the onvm_pkt_meta contains the information necessary for the onv_mgr to decide what to do next with the packet. It includes the next destination NF, the action to be performed on the packet, eg: forward or drop, etc.
