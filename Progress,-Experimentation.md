@@ -46,6 +46,20 @@ Each packet was set to be of size 1000bytes and the rate was set to 1000MBps. We
 
 ![tb_nf_rate](https://github.com/rohit-mp/onvm-qos/blob/master/img/tb_nf_rate.png)
 
+#### Testing Depth  
+
+To test the depth, we made use of another NF named [bursty_forward](https://github.com/rohit-mp/openNetVM/tree/bursty_forward_nf/examples/bursty_forward). It uses two parameters:
+- PKT_BURST_SIZE - how many pkts to enqueue at once, and
+- SLEEP_TIME - after how many seconds do I start processing the pkts again after one enqueue operation
+
+This was done solely to let the token_bucket get filled again before receiving the next burst and thus, a large amount of pkts get dropped.
+
+The flow used was:
+
+```Pktgen -> bursty_forward -> simple_forward_tb ->drop```
+
+Though the result can't effectively be displayed here, by using a rate much smaller than the depth and by sending large bursts of packets, we could observe that the output burst allowed by simple_fwd_tb was never more than the set depth.
+
 ---
 
 ## Milestone 2
