@@ -36,32 +36,15 @@ If tokens are insufficient when a packet is ready to be processed, the packet is
 
 The code can be found [here](https://github.com/rohit-mp/openNetVM/tree/token_bucket/examples/simple_forward_tb).
 
-#### Screenshots [To be updated with pktgen results]
-##### Varying R with D = 10,000.
-1. R = 1,000
+#### Testing Rate  
 
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R=1000.png]]
+The flow used for the run was:
 
-2. R = 100
+```Pktgen -> simple_forward -> simple_forward_tb -> drop```
 
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R=100.png]]
+Each packet was set to be of size 1000bytes and the rate was set to 1000MBps. We can see that simple_forward has an input bandwidth of 1225MBps, and that simple_fwd_tb has an output bandwidth (denoted by tx_drop_pps) of 1003MBps thus effectively controlling the output bandwidth to the set rate.
 
-3. R = 10
-
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/R=10.png]]
-
-##### Varying D with R = 1,000.
-1. D = 1,000
-
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=1000.png]]
-
-2. D = 10,000
-
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=10000.png]]
-
-3. D = 100,000
-
-[[https://github.com/rohit-mp/onvm-qos/blob/master/img/D=100000.png]]
+![tb_nf_rate](https://github.com/rohit-mp/onvm-qos/blob/master/img/tb_nf_rate.png)
 
 ---
 
