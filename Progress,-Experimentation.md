@@ -36,7 +36,7 @@ If tokens are insufficient when a packet is ready to be processed, the packet is
 
 The code can be found [here](https://github.com/rohit-mp/openNetVM/tree/token_bucket/examples/simple_forward_tb).
 
-#### Screenshots
+#### Screenshots [To be updated with pktgen results]
 ##### Varying R with D = 10,000.
 1. R = 1,000
 
