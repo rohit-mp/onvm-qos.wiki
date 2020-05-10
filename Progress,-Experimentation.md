@@ -26,12 +26,13 @@ We created a NF called `simple_forward_tb`. We introduced 5 new variables, namel
 The algorithm:
 ```
 for each pkt:
-  if available tokens are insufficient:
-    while available tokens are insufficient:
+  while available tokens are insufficient:
       generate tokens corresponding to rate
   process pkt
   update tokens
 ```
+
+If tokens are insufficient when a packet is ready to be processed, the packet is stalled until sufficient tokens are generated. This ofcourse leads to buildup in the queue and once the queue is full, the excess packets are dropped.
 
 The code can be found [here](https://github.com/rohit-mp/openNetVM/tree/token_bucket/examples/simple_forward_tb).
 
